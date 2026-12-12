@@ -19,20 +19,46 @@
     </ul>
   </nav>
 
-  <main>
+  <main class="projects">
     <div class="entry">
-      <div class="title">Interactive xG Visualizer, <i>React, Three.js, FastAPI</i></div>
+      <div class="head">
+        <div class="title"><b>Autonomous Racing Agent</b>, <i>Python, Gymnasium, Stable-Baselines3</i></div>
+        <a class="date" href="https://github.com/Kai-Gowers/self-driving">GitHub</a>
+      </div>
+      <ul>
+        <li>Built a racing simulator and Gymnasium environment for Silverstone, and trained a PPO agent for 150M steps.</li>
+        <li>The agent found the optimal racing line around the circuit.</li>
+      </ul>
+      <div class="shots single">
+        <img src="assets/AutonomousRacing.png" alt="Racing line driven by the PPO agent around Silverstone" loading="lazy">
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="head">
+        <div class="title"><b>Interactive xG Visualizer</b>, <i>React, Three.js, FastAPI</i></div>
+        <a class="date" href="https://github.com/Kai-Gowers/xG-Visualization">GitHub</a>
+      </div>
       <ul>
         <li>Real-time 3D soccer shot scene that recomputes goal probability as you drag the shooter, keeper and defenders.</li>
         <li>Gradient-boosted model trained on 100k+ shots.</li>
       </ul>
+      <div class="shots single">
+        <img src="assets/XGVisualization1.png" alt="Interactive xG visualizer 3D shot scene" loading="lazy">
+      </div>
     </div>
 
     <div class="entry">
-      <div class="title">NYT Pips Solver, <i>Python, Pygame</i></div>
+      <div class="head">
+        <div class="title"><b>NYT Pips Solver</b>, <i>Python, Pygame</i></div>
+        <a class="date" href="https://github.com/Kai-Gowers/Pips-Solver">GitHub</a>
+      </div>
       <ul>
         <li>Solves any New York Times Pips puzzle as a constraint satisfaction problem with the Z3 SMT solver.</li>
       </ul>
+      <div class="shots single">
+        <img src="assets/Pips1.png" alt="Pips Solver puzzle editor" loading="lazy">
+      </div>
     </div>
 
   </main>

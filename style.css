@@ -53,6 +53,11 @@ p { margin-bottom: 12px; }
 .entry ul { padding-left: 18px; margin-top: 4px; }
 .entry li { margin-bottom: 4px; }
 
+.projects .entry { margin-bottom: 44px; }
+.shots { display: flex; gap: 10px; margin-top: 12px; }
+.shots img { display: block; flex-basis: 0; min-width: 0; width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; }
+.shots.single img { flex: none; width: auto; height: 380px; max-width: 100%; object-fit: contain; }
+
 .links a { margin-right: 16px; }
 
 .points { padding-left: 18px; margin-bottom: 12px; }
@@ -63,4 +68,5 @@ p { margin-bottom: 12px; }
   nav { flex: none; }
   nav ul { display: flex; gap: 20px; flex-wrap: wrap; }
   .entry .head { flex-direction: column; gap: 0; }
+  .shots.single img { height: auto; }
 }
