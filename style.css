@@ -53,6 +53,9 @@ p { margin-bottom: 12px; }
 .entry ul { padding-left: 18px; margin-top: 4px; }
 .entry li { margin-bottom: 4px; }
 
+.skills { display: grid; grid-template-columns: max-content 1fr; gap: 4px 24px; }
+.skills dt { font-style: italic; }
+
 .projects .entry { margin-bottom: 44px; }
 .shots { display: flex; gap: 10px; margin-top: 12px; }
 .shots img { display: block; flex-basis: 0; min-width: 0; width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; }
